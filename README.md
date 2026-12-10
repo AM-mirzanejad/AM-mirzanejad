@@ -29,7 +29,19 @@
       <img src="https://img.shields.io/badge/Email-0F294A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
     </a>
     <a href="https://am-mirzanejad.github.io/university-of-tehran-thesis-generator/" target="_blank">
-      <img src="https://img.shields.io/badge/Live_App-Tehran_Thesis-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Tehran Thesis Live" />
+      <img src="https://img.shields.io/badge/Live-Tehran_Thesis-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Tehran Thesis Live" />
+    </a>
+    <a href="https://am-mirzanejad.github.io/AcademicCV-Studio/" target="_blank">
+      <img src="https://img.shields.io/badge/Live-AcademicCV_Studio-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="AcademicCV Studio Live" />
+    </a>
+    <a href="https://am-mirzanejad.github.io/ClinML-Studio/" target="_blank">
+      <img src="https://img.shields.io/badge/Live-ClinML_Studio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="ClinML Studio Live" />
+    </a>
+    <a href="https://am-mirzanejad.github.io/ai-research-radar/" target="_blank">
+      <img src="https://img.shields.io/badge/Live-AI_Research_Radar-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="AI Research Radar Live" />
+    </a>
+    <a href="https://am-mirzanejad.github.io/RepoPulse/" target="_blank">
+      <img src="https://img.shields.io/badge/Live-RepoPulse-0369A1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="RepoPulse Live" />
     </a>
     <img src="https://komarev.com/ghpvc/?username=AM-mirzanejad&label=Profile+Views&color=0F294A&style=for-the-badge" alt="Profile Views" />
   </p>
@@ -58,10 +70,10 @@
 | Project | Domain | Highlights | Stack |
 | :--- | :--- | :--- | :--- |
 | **[Tehran Thesis (`university-of-tehran-thesis-generator`)](https://github.com/AM-mirzanejad/university-of-tehran-thesis-generator)** | Full-Stack Web & LaTeX | Live A4 Studio, Word/PDF importer, KaTeX math, Chart.js, instant PDF/DOCX/ZIP export ([Live Demo](https://am-mirzanejad.github.io/university-of-tehran-thesis-generator/)) | `TypeScript` `React` `LaTeX` `Tailwind` |
-| **[AI Research Radar (`ai-research-radar`)](https://github.com/AM-mirzanejad/ai-research-radar)** | AI Research Automation | Daily Hugging Face + arXiv paper tracker, code-link detector, BibTeX/RSS & Live Web Radar ([Live App](https://am-mirzanejad.github.io/ai-research-radar/)) | `Python` `arXiv API` `HF API` `GitHub Pages` |
-| **[RepoPulse (`RepoPulse`)](https://github.com/AM-mirzanejad/RepoPulse)** | DevTools & Security | Zero-dependency repository health auditor, secret scanner, HTML/SVG reporter & GitHub Action PR Reviewer ([Live Auditor](https://am-mirzanejad.github.io/RepoPulse/)) | `Python` `GitHub Actions` `CLI` `SVG` |
-| **[AcademicCV Studio (`AcademicCV-Studio`)](https://github.com/AM-mirzanejad/AcademicCV-Studio)** | Academic Productivity | Bilingual (EN/FA) A4 CV builder with GitHub auto-import, 3 templates, instant PDF & LaTeX export ([Live Studio](https://am-mirzanejad.github.io/AcademicCV-Studio/)) | `TypeScript/JS` `LaTeX` `HTML/CSS` |
-| **[ClinML Studio (`ClinML-Studio`)](https://github.com/AM-mirzanejad/ClinML-Studio)** | Healthcare ML | Stratified K-Fold clinical ML benchmark, ROC-AUC, confusion matrix & permutation explainability ([Live Report](https://am-mirzanejad.github.io/ClinML-Studio/)) | `Python` `NumPy` `Pandas` `Scikit-Learn` |
+| **[AI Research Radar (`ai-research-radar`)](https://github.com/AM-mirzanejad/ai-research-radar)** | AI Research Automation | Daily HF + arXiv tracker, live browser arXiv search, personal reading list & notes, BibTeX/APA/IEEE/RIS/RSS & bilingual EN/FA UI ([Live Radar](https://am-mirzanejad.github.io/ai-research-radar/)) | `Python` `arXiv API` `HF API` `GitHub Pages` |
+| **[RepoPulse (`RepoPulse`)](https://github.com/AM-mirzanejad/RepoPulse)** | DevTools & Security | Zero-dependency repository health & AST security auditor, SARIF 2.1.0, PR reviewer & Live Browser Auditor ([Live Auditor](https://am-mirzanejad.github.io/RepoPulse/)) | `Python` `GitHub Actions` `SARIF` `SVG` |
+| **[AcademicCV Studio (`AcademicCV-Studio`)](https://github.com/AM-mirzanejad/AcademicCV-Studio)** | Academic Productivity | 100% bilingual (EN LTR / FA RTL) A4 CV studio with 20 categorized templates, inline edit, GitHub/ORCID/DOI/BibTeX import, JD matcher & PDF/LaTeX/Word export ([Live Studio](https://am-mirzanejad.github.io/AcademicCV-Studio/)) | `Vanilla JS` `LaTeX` `HTML/CSS` |
+| **[ClinML Studio (`ClinML-Studio`)](https://github.com/AM-mirzanejad/ClinML-Studio)** | Healthcare & Tabular ML | Zero-server interactive ML studio: 6 real-world datasets, custom CSV upload, Live What-If Predictor, Scored CSV export, Stratified CV & bilingual EN/FA UI ([Live Studio](https://am-mirzanejad.github.io/ClinML-Studio/)) | `Python` `NumPy` `Scikit-Learn` `Browser ML` |
 | **[Heart Failure Prediction](https://github.com/AM-mirzanejad/Heart-Failure-Prediction)** | Healthcare ML | Clinical classification pipeline for cardiovascular risk assessment (★4) | `Python` `Scikit-Learn` `NumPy` |
 | **[Stroke Prediction](https://github.com/AM-mirzanejad/Stroke-Prediction)** | Healthcare ML | Predictive modeling, EDA, and class-imbalance handling on clinical records | `Python` `Pandas` `Scikit-Learn` |
 | **[Car Price Prediction](https://github.com/AM-mirzanejad/Car-Price-Prediction)** | Regression ML | Feature engineering & ensemble regression for vehicle market valuation | `Python` `Scikit-Learn` `Seaborn` |

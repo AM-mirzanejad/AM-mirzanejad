@@ -7,11 +7,9 @@
   />
 </p>
 
-<!-- Brand Identity + Live Firing Neural Network Banner -->
+<!-- Brand Identity & Live Typing -->
 <div align="center">
-  <img src="./brand/logo-circle.png" alt="Amirhosein Mirzanejad — AI Engineer" width="185" />
-  <br /><br />
-  <img src="./assets/neural-hero.svg" alt="Animated Neural Network Banner" width="840" />
+  <img src="./brand/logo-circle.png" alt="Amirhosein Mirzanejad — AI Engineer" width="190" />
 
   <p>
     <img
@@ -48,8 +46,8 @@
     </td>
     <td width="44%" align="center" valign="middle">
       <img
-        src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif"
-        alt="Amirhosein Mirzanejad — Coding Workspace"
+        src="./Tech%20Infographics.gif"
+        alt="AI & Silicon Compute Architecture"
         width="100%"
       />
     </td>
@@ -64,6 +62,8 @@
   <img src="./assets/ai-dashboard.svg" alt="Live GitHub Engineering Telemetry Dashboard" width="840" />
   <br /><br />
   <img src="./assets/skill-radar.svg" alt="Animated AI Skill Radar and Live Commits Feed" width="840" />
+  <br /><br />
+  <img src="./assets/commit-wave.svg" alt="14-Day Commit Pulse Waveform" width="840" />
   <br /><br />
   <img
     src="https://streak-stats.demolab.com?user=AM-mirzanejad&theme=tokyonight&hide_border=true&ring=0EA5E9&fire=38BDF8&currStreakLabel=38BDF8"

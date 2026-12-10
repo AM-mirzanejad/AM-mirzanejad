@@ -342,6 +342,87 @@ def generate_skill_radar(events: list[dict], now_str: str) -> None:
     (ASSETS_DIR / "skill-radar.svg").write_text(svg, encoding="utf-8")
 
 
+def generate_commit_wave(events: list[dict], now_str: str) -> None:
+    tehran_tz = timezone(timedelta(hours=3, minutes=30))
+    today = datetime.now(tehran_tz).date()
+    days = [today - timedelta(days=13 - i) for i in range(14)]
+    counts = {d: 0 for d in days}
+
+    for ev in events:
+        if ev.get("type") != "PushEvent":
+            continue
+        created = ev.get("created_at", "")
+        if not created:
+            continue
+        try:
+            dt = datetime.fromisoformat(created.replace("Z", "+00:00")).astimezone(tehran_tz).date()
+            if dt in counts:
+                commits = (ev.get("payload", {}) or {}).get("commits", []) or []
+                counts[dt] += max(1, len(commits))
+        except Exception:
+            pass
+
+    vals = [counts[d] for d in days]
+    max_val = max(vals) or 1
+    w, h = 840, 210
+    pad_l, pad_r, pad_t, pad_b = 46, 36, 56, 40
+    plot_w = w - pad_l - pad_r
+    plot_h = h - pad_t - pad_b
+
+    pts = []
+    dots = []
+    x_labels = []
+    for i, d in enumerate(days):
+        px = pad_l + (i / 13) * plot_w
+        py = pad_t + plot_h - (vals[i] / max_val) * (plot_h - 10)
+        pts.append((px, py))
+        if vals[i] > 0:
+            dots.append(
+                f'<circle cx="{px:.1f}" cy="{py:.1f}" r="4" fill="#38BDF8">'
+                f'<animate attributeName="r" values="3.5;5.5;3.5" dur="2.2s" begin="{i*0.15:.2f}s" repeatCount="indefinite"/>'
+                f'</circle>'
+            )
+        else:
+            dots.append(f'<circle cx="{px:.1f}" cy="{py:.1f}" r="2.5" fill="#1E3A8A"/>')
+        if i % 2 == 0 or i == 13:
+            x_labels.append(
+                f'<text x="{px:.1f}" y="{h - 14}" fill="#94A3B8" font-size="10.5" text-anchor="middle">{d.strftime("%b %d")}</text>'
+            )
+
+    line_d = "M " + " L ".join(f"{px:.1f},{py:.1f}" for px, py in pts)
+    area_d = f"{line_d} L {pts[-1][0]:.1f},{pad_t + plot_h:.1f} L {pts[0][0]:.1f},{pad_t + plot_h:.1f} Z"
+    total_recent = sum(vals)
+
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none">
+  <defs>
+    <linearGradient id="wbg" x1="0" y1="0" x2="{w}" y2="{h}" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#061021"/>
+      <stop offset="100%" stop-color="#0F294A"/>
+    </linearGradient>
+    <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }}
+  </style>
+
+  <rect width="{w}" height="{h}" rx="18" fill="url(#wbg)" stroke="#1E3A8A" stroke-width="1.5"/>
+  <text x="40" y="34" fill="#F8FAFC" font-size="14" font-weight="700">14-Day Commit Pulse Waveform (Live GitHub Events)</text>
+  <text x="800" y="34" fill="#38BDF8" font-size="12" font-weight="700" text-anchor="end">{total_recent} recent commits • {now_str}</text>
+
+  <line x1="{pad_l}" y1="{pad_t + plot_h}" x2="{w - pad_r}" y2="{pad_t + plot_h}" stroke="#1E3A8A" stroke-width="1"/>
+  <path d="{area_d}" fill="url(#areaGrad)"/>
+  <path d="{line_d}" fill="none" stroke="#38BDF8" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+
+  {"".join(dots)}
+  {"".join(x_labels)}
+</svg>
+'''
+    (ASSETS_DIR / "commit-wave.svg").write_text(svg, encoding="utf-8")
+
+
 def main() -> None:
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     user = gh_get(f"https://api.github.com/users/{USERNAME}")
@@ -376,7 +457,8 @@ def main() -> None:
     generate_dashboard(public_repos, total_stars, followers, top_langs, total_bytes, now_str)
     generate_terminal(public_repos, total_stars, latest_repo, now_str)
     generate_skill_radar(events if isinstance(events, list) else [], now_str)
-    print(f"Generated all 3 SVGs ({public_repos} repos, {total_stars} stars, {len(top_langs)} langs)")
+    generate_commit_wave(events if isinstance(events, list) else [], now_str)
+    print(f"Generated all 4 SVGs ({public_repos} repos, {total_stars} stars, {len(top_langs)} langs)")
 
 
 if __name__ == "__main__":

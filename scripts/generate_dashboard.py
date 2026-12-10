@@ -12,6 +12,7 @@ import json
 import math
 import os
 import urllib.request
+import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -259,37 +260,20 @@ def generate_skill_radar(events: list[dict], now_str: str) -> None:
         elif math.cos(ang) < -0.25:
             anchor = "end"
         labels.append(
-            f'<text x="{lx:.1f}" y="{ly + 4:.1f}" fill="#CBD5E1" font-size="10.5" font-weight="600" text-anchor="{anchor}">{name}</text>'
+            f'<text x="{lx:.1f}" y="{ly + 4:.1f}" fill="#CBD5E1" font-size="10.5" font-weight="600" text-anchor="{anchor}">{html.escape(name)}</text>'
         )
 
-    # Extract recent unique activity items
+    # Extract recent commits directly from recently pushed repos
     feed_rows = []
-    seen = set()
-    for ev in events:
-        etype = ev.get("type", "")
-        repo_name = (ev.get("repo", {}) or {}).get("name", "").split("/")[-1]
-        if not repo_name:
-            continue
-        if etype == "PushEvent":
-            commits = (ev.get("payload", {}) or {}).get("commits", []) or []
-            msg = commits[-1].get("message", "Pushed updates").splitlines()[0] if commits else "Pushed commits"
-            label = f"⚡ {repo_name}: {msg[:36]}"
-        elif etype == "CreateEvent":
-            label = f"🚀 Created branch/repo in {repo_name}"
-        elif etype == "WatchEvent":
-            label = f"⭐ Starred {repo_name}"
-        else:
-            continue
-        if label in seen:
-            continue
-        seen.add(label)
+    for ev in events[:5]:
+        repo_name = ev.get("repo", "")
+        msg = ev.get("message", "Updated repository").splitlines()[0]
+        label = f"⚡ {repo_name}: {msg[:38]}"
         y_pos = 88 + len(feed_rows) * 38
         feed_rows.append(
             f'<rect x="380" y="{y_pos - 18}" width="420" height="30" rx="8" fill="#0F294A" stroke="#1E40AF" stroke-width="1"/>'
             f'<text x="394" y="{y_pos + 1}" fill="#E2E8F0" font-size="11.5">{html.escape(label)}</text>'
         )
-        if len(feed_rows) >= 5:
-            break
 
     if not feed_rows:
         feed_rows.append(
@@ -342,23 +326,20 @@ def generate_skill_radar(events: list[dict], now_str: str) -> None:
     (ASSETS_DIR / "skill-radar.svg").write_text(svg, encoding="utf-8")
 
 
-def generate_commit_wave(events: list[dict], now_str: str) -> None:
+def generate_commit_wave(commits_list: list[dict], now_str: str) -> None:
     tehran_tz = timezone(timedelta(hours=3, minutes=30))
     today = datetime.now(tehran_tz).date()
     days = [today - timedelta(days=13 - i) for i in range(14)]
     counts = {d: 0 for d in days}
 
-    for ev in events:
-        if ev.get("type") != "PushEvent":
-            continue
-        created = ev.get("created_at", "")
+    for c in commits_list:
+        created = c.get("date", "")
         if not created:
             continue
         try:
             dt = datetime.fromisoformat(created.replace("Z", "+00:00")).astimezone(tehran_tz).date()
             if dt in counts:
-                commits = (ev.get("payload", {}) or {}).get("commits", []) or []
-                counts[dt] += max(1, len(commits))
+                counts[dt] += 1
         except Exception:
             pass
 
@@ -427,12 +408,32 @@ def main() -> None:
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     user = gh_get(f"https://api.github.com/users/{USERNAME}")
     repos = gh_get(f"https://api.github.com/users/{USERNAME}/repos?per_page=100&sort=pushed&type=owner")
-    events = gh_get(f"https://api.github.com/users/{USERNAME}/events/public?per_page=30")
 
     public_repos = int(user.get("public_repos", 0))
     followers = int(user.get("followers", 0))
     total_stars = sum(int(r.get("stargazers_count", 0)) for r in repos)
     latest_repo = repos[0].get("name", "university-of-tehran-thesis-generator") if repos else "Tehran-Thesis"
+
+    # Fetch real recent commits across top 6 recently pushed repos (last 14 days)
+    since_iso = (datetime.now(timezone.utc) - timedelta(days=14)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    recent_commits: list[dict] = []
+    for repo in repos[:6]:
+        rname = repo.get("name")
+        if not rname:
+            continue
+        try:
+            commits_data = gh_get(
+                f"https://api.github.com/repos/{USERNAME}/{rname}/commits?since={since_iso}&per_page=30"
+            )
+            if isinstance(commits_data, list):
+                for c in commits_data:
+                    commit_obj = c.get("commit", {}) or {}
+                    cdate = ((commit_obj.get("author") or {}).get("date")) or ""
+                    cmsg = commit_obj.get("message", "Updated")
+                    recent_commits.append({"repo": rname, "date": cdate, "message": cmsg})
+        except Exception:
+            pass
+    recent_commits.sort(key=lambda x: x.get("date", ""), reverse=True)
 
     lang_bytes: dict[str, int] = {}
     for repo in repos:
@@ -456,9 +457,14 @@ def main() -> None:
 
     generate_dashboard(public_repos, total_stars, followers, top_langs, total_bytes, now_str)
     generate_terminal(public_repos, total_stars, latest_repo, now_str)
-    generate_skill_radar(events if isinstance(events, list) else [], now_str)
-    generate_commit_wave(events if isinstance(events, list) else [], now_str)
-    print(f"Generated all 4 SVGs ({public_repos} repos, {total_stars} stars, {len(top_langs)} langs)")
+    generate_skill_radar(recent_commits, now_str)
+    generate_commit_wave(recent_commits, now_str)
+
+    # Validate every generated SVG is well-formed XML so GitHub Camo never rejects it
+    for svg_file in ASSETS_DIR.glob("*.svg"):
+        ET.parse(svg_file)
+
+    print(f"Generated & validated all 4 SVGs ({public_repos} repos, {total_stars} stars, {len(recent_commits)} recent commits)")
 
 
 if __name__ == "__main__":

@@ -37,22 +37,11 @@
 
 ---
 
-## 💻 Interactive AI Terminal & Workspace
+## 💻 Interactive AI Terminal & Profile
 
-<table>
-  <tr>
-    <td width="56%" align="center" valign="middle">
-      <img src="./assets/ai-terminal.svg" alt="Live Animated AI Terminal" width="100%" />
-    </td>
-    <td width="44%" align="center" valign="middle">
-      <img
-        src="./Tech%20Infographics.gif"
-        alt="AI & Silicon Compute Architecture"
-        width="100%"
-      />
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/ai-terminal.svg" alt="Live Animated AI Terminal" width="660" />
+</div>
 
 ---
 

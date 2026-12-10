@@ -58,6 +58,7 @@
 | Project | Domain | Highlights | Stack |
 | :--- | :--- | :--- | :--- |
 | **[Tehran Thesis (`university-of-tehran-thesis-generator`)](https://github.com/AM-mirzanejad/university-of-tehran-thesis-generator)** | Full-Stack Web & LaTeX | Live A4 Studio, Word/PDF importer, KaTeX math, Chart.js, instant PDF/DOCX/ZIP export ([Live Demo](https://am-mirzanejad.github.io/university-of-tehran-thesis-generator/)) | `TypeScript` `React` `LaTeX` `Tailwind` |
+| **[AI Research Radar (`ai-research-radar`)](https://github.com/AM-mirzanejad/ai-research-radar)** | AI Research Automation | Daily Hugging Face + arXiv paper tracker, code-link detector, BibTeX/RSS & Live Web Radar ([Live App](https://am-mirzanejad.github.io/ai-research-radar/)) | `Python` `arXiv API` `HF API` `GitHub Pages` |
 | **[Heart Failure Prediction](https://github.com/AM-mirzanejad/Heart-Failure-Prediction)** | Healthcare ML | Clinical classification pipeline for cardiovascular risk assessment (★4) | `Python` `Scikit-Learn` `NumPy` |
 | **[Stroke Prediction](https://github.com/AM-mirzanejad/Stroke-Prediction)** | Healthcare ML | Predictive modeling, EDA, and class-imbalance handling on clinical records | `Python` `Pandas` `Scikit-Learn` |
 | **[Car Price Prediction](https://github.com/AM-mirzanejad/Car-Price-Prediction)** | Regression ML | Feature engineering & ensemble regression for vehicle market valuation | `Python` `Scikit-Learn` `Seaborn` |

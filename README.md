@@ -1,7 +1,7 @@
 <!-- Animated Waving Header -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:081428,50:0F294A,100:0EA5E9&height=175&section=header&text=Amirhosein%20Mirzanejad&fontSize=38&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20University%20of%20Tehran%20%E2%80%A2%20ML%20%26%20Full-Stack&descSize=16&descAlignY=62"
+    src="./assets/header-wave.svg"
     alt="Amirhosein Mirzanejad Animated Header"
     width="100%"
   />

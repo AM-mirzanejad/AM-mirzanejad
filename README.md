@@ -1,19 +1,21 @@
 <!-- Animated Waving Header -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:081428,50:0F294A,100:0EA5E9&height=180&section=header&text=Amirhosein%20Mirzanejad&fontSize=38&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Full-Stack%20TypeScript&descSize=16&descAlignY=62"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:081428,50:0F294A,100:0EA5E9&height=175&section=header&text=Amirhosein%20Mirzanejad&fontSize=38&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Full-Stack%20TypeScript&descSize=16&descAlignY=62"
     alt="Amirhosein Mirzanejad Animated Header"
     width="100%"
   />
 </p>
 
-<!-- Brand Identity & Live Typing -->
+<!-- Brand Identity + Live Firing Neural Network Banner -->
 <div align="center">
   <img src="./brand/logo-circle.png" alt="Amirhosein Mirzanejad — AI Engineer" width="185" />
+  <br /><br />
+  <img src="./assets/neural-hero.svg" alt="Animated Neural Network Banner" width="840" />
 
   <p>
     <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=0EA5E9&center=true&vCenter=true&width=760&lines=Hi+%F0%9F%91%8B%2C+I'm+Amirhosein+Mirzanejad;AI+Engineer+%7C+Machine+Learning+%26+Deep+Learning;Creator+of+Tehran+Thesis+(29+UT+Faculties+Supported);Turning+Research+Ideas+into+Production+Software"
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&color=0EA5E9&center=true&vCenter=true&width=760&lines=Hi+%F0%9F%91%8B%2C+I'm+Amirhosein+Mirzanejad;AI+Engineer+%7C+Machine+Learning+%26+Deep+Learning;Creator+of+Tehran+Thesis+(29+UT+Faculties+Supported);Turning+Research+Ideas+into+Production+Software"
       alt="Typing Animation — Amirhosein Mirzanejad"
     />
   </p>
@@ -37,19 +39,14 @@
 
 ---
 
-## 👨‍💻 About Me & Workspace
+## 💻 Interactive AI Terminal & Workspace
 
 <table>
   <tr>
-    <td width="55%" valign="middle">
-      <ul>
-        <li>🎓 <strong>Software Engineering</strong> graduate from <strong>Shamsipour University</strong> — based in <strong>Tehran, Iran</strong>.</li>
-        <li>🤖 Specialized in <strong>Machine Learning</strong>, <strong>Deep Learning</strong>, <strong>Applied Data Science</strong>, and <strong>Full-Stack Web Engineering</strong>.</li>
-        <li>🚀 Creator of <a href="https://github.com/AM-mirzanejad/university-of-tehran-thesis-generator"><strong>Tehran Thesis</strong></a> — an automated LaTeX/XePersian &amp; Live A4 Thesis Studio supporting all 29 University of Tehran faculties.</li>
-        <li>⚡ Passionate about building interactive, intelligent, and open-source tools that solve real-world problems.</li>
-      </ul>
+    <td width="56%" align="center" valign="middle">
+      <img src="./assets/ai-terminal.svg" alt="Live Animated AI Terminal" width="100%" />
     </td>
-    <td width="45%" align="center" valign="middle">
+    <td width="44%" align="center" valign="middle">
       <img
         src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif"
         alt="Amirhosein Mirzanejad — Coding Workspace"
@@ -61,15 +58,13 @@
 
 ---
 
-## ⚡ Live Engineering Telemetry (Auto-Updated via GitHub Actions)
+## ⚡ Live Engineering Telemetry & Radar Scanner
 
 <div align="center">
   <img src="./assets/ai-dashboard.svg" alt="Live GitHub Engineering Telemetry Dashboard" width="840" />
-</div>
-
-<br />
-
-<div align="center">
+  <br /><br />
+  <img src="./assets/skill-radar.svg" alt="Animated AI Skill Radar and Live Commits Feed" width="840" />
+  <br /><br />
   <img
     src="https://streak-stats.demolab.com?user=AM-mirzanejad&theme=tokyonight&hide_border=true&ring=0EA5E9&fire=38BDF8&currStreakLabel=38BDF8"
     alt="GitHub Streak Stats"
@@ -78,9 +73,11 @@
 
 ---
 
-## 🐍 Live Contribution Snake
+## 🏙️ 3D Isometric Contribution Skyline & Live Snake
 
 <div align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Isometric Contribution Skyline" width="840" />
+  <br /><br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AM-mirzanejad/AM-mirzanejad/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AM-mirzanejad/AM-mirzanejad/output/github-snake.svg" />
@@ -90,7 +87,7 @@
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured Projects & Interactive Architecture
 
 | Project | Domain | Highlights | Stack |
 | :--- | :--- | :--- | :--- |
@@ -100,6 +97,25 @@
 | **[Car Price Prediction](https://github.com/AM-mirzanejad/Car-Price-Prediction)** | Regression ML | Feature engineering & ensemble regression for vehicle market valuation | `Python` `Scikit-Learn` `Seaborn` |
 | **[Hotel Reservation Prediction](https://github.com/AM-mirzanejad/Prediction-Hotel-Reservation)** | Business Analytics ML | Booking cancellation forecasting to reduce hospitality revenue loss | `Python` `Pandas` `ML` |
 | **[House Price Predictor](https://github.com/AM-mirzanejad/HousePricePredictor)** | Real Estate ML | End-to-end housing price estimation notebook & evaluation pipeline | `Python` `NumPy` `Matplotlib` |
+
+<details>
+  <summary>🎓 <strong>Click to Expand: Tehran Thesis — Flagship Architecture Deep Dive</strong></summary>
+  <br />
+  <ul>
+    <li><strong>Browser-Native LaTeX + A4 Studio:</strong> Zero-server React + TypeScript engine generating full XePersian thesis packages for all 29 University of Tehran faculties (BSc, MSc, PhD).</li>
+    <li><strong>Document Intelligence:</strong> Built-in <code>pdfjs-dist</code> &amp; <code>JSZip</code> importers extracting chapters, multi-column tables, raster/vector charts, and Word footnotes directly into live A4 pages.</li>
+    <li><strong>Academic Hub:</strong> IEEE/APA/Chicago citations, BibTeX/RIS batch import, Irandoc readiness validator, Defense Slide Deck generator, and instant Print-to-PDF export.</li>
+  </ul>
+</details>
+
+<details>
+  <summary>🧠 <strong>Click to Expand: AI &amp; Machine Learning Engineering Focus</strong></summary>
+  <br />
+  <ul>
+    <li><strong>Clinical &amp; Tabular ML:</strong> Feature selection, SMOTE/class-balancing, cross-validation, and ensemble tree/gradient-boosting pipelines for healthcare &amp; business risk prediction.</li>
+    <li><strong>Deep Learning &amp; Vision:</strong> Neural architectures with PyTorch, TensorFlow/Keras, OpenCV, and dimensionality reduction (UMAP) for high-dimensional representations.</li>
+  </ul>
+</details>
 
 ---
 

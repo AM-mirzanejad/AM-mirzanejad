@@ -1,12 +1,3 @@
-<!-- Animated Waving Header -->
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:081428,50:0F294A,100:0EA5E9&height=175&section=header&text=Amirhosein%20Mirzanejad&fontSize=38&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20University%20of%20Tehran%20%E2%80%A2%20ML%20%26%20Full-Stack&descSize=16&descAlignY=62"
-    alt="Amirhosein Mirzanejad Animated Header"
-    width="100%"
-  />
-</p>
-
 <!-- Brand Identity & Live Typing -->
 <div align="center">
   <img src="./brand/logo-circle.png" alt="Amirhosein Mirzanejad — AI Engineer" width="190" />
@@ -37,23 +28,11 @@
 
 ---
 
-## 👨‍💻 About Me & Live AI Terminal
+## 💻 Live AI Terminal
 
-<table>
-  <tr>
-    <td width="46%" valign="middle">
-      <ul>
-        <li>🎓 <strong>University of Tehran</strong> — Software &amp; AI Engineering, based in <strong>Tehran, Iran</strong>.</li>
-        <li>🤖 Specialized in <strong>Machine Learning</strong>, <strong>Deep Learning</strong>, <strong>Applied Data Science</strong>, and <strong>Full-Stack TypeScript</strong>.</li>
-        <li>🚀 Creator of <a href="https://github.com/AM-mirzanejad/university-of-tehran-thesis-generator"><strong>Tehran Thesis</strong></a> — an automated LaTeX/XePersian &amp; Live A4 Thesis Studio supporting all 29 UT faculties.</li>
-        <li>⚡ Passionate about turning research ideas into clean, fast, open-source software.</li>
-      </ul>
-    </td>
-    <td width="54%" align="center" valign="middle">
-      <img src="./assets/ai-terminal.svg" alt="Live Animated AI Terminal" width="100%" />
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/ai-terminal.svg" alt="Live Animated AI Terminal" width="680" />
+</div>
 
 ---
 

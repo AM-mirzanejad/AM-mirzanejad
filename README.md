@@ -33,6 +33,14 @@
     </a>
     <img src="https://komarev.com/ghpvc/?username=AM-mirzanejad&label=Profile+Views&color=0F294A&style=for-the-badge" alt="Profile Views" />
   </p>
+
+  <p>
+    <a href="#-live-ai-terminal">Terminal</a> &nbsp;•&nbsp;
+    <a href="#-featured-projects--architecture">Projects</a> &nbsp;•&nbsp;
+    <a href="#-live-engineering-telemetry--radar-scanner">Telemetry</a> &nbsp;•&nbsp;
+    <a href="#-3d-isometric-contribution-skyline--live-snake">3D Skyline</a> &nbsp;•&nbsp;
+    <a href="#-tech-stack--libraries">Tech Stack</a>
+  </p>
 </div>
 
 ---
@@ -40,7 +48,7 @@
 ## 💻 Live AI Terminal
 
 <div align="center">
-  <img src="./assets/ai-terminal.svg?v=ut" alt="Live Animated AI Terminal" width="680" />
+  <img src="./assets/ai-terminal.svg?v=ut" alt="Live Animated AI Terminal" width="840" />
 </div>
 
 ---
@@ -156,7 +164,7 @@
 <!-- Animated Waving Footer -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:0F294A,100:081428&height=110&section=footer&animation=fadeIn"
+    src="./assets/footer-wave.svg"
     alt="Footer Wave"
     width="100%"
   />

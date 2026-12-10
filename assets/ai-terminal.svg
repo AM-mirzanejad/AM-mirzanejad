@@ -27,7 +27,7 @@
   <text x="125" y="88" fill="#F8FAFC" font-size="12">Amirhosein Mirzanejad (AM-mirzanejad)</text>
 
   <text x="20" y="110" fill="#38BDF8" font-size="12" font-weight="700">BASE:</text>
-  <text x="125" y="110" fill="#E2E8F0" font-size="12">Tehran, Iran • Shamsipour Univ (SW Eng)</text>
+  <text x="125" y="110" fill="#E2E8F0" font-size="12">Tehran, Iran • University of Tehran</text>
 
   <text x="20" y="132" fill="#38BDF8" font-size="12" font-weight="700">CORE:</text>
   <text x="125" y="132" fill="#FBBF24" font-size="12">Python • PyTorch • TensorFlow • TypeScript</text>

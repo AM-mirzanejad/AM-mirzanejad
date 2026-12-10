@@ -1,214 +1,110 @@
-<!-- Header Typing Animation -->
-<p align="center" style="margin-top: 20px;">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=4000&pause=1000&color=39FF14&center=true&vCenter=true&width=800&lines=Hi+%F0%9F%91%8B%2C+I'm+AmirHosein+Mirzanejad"
-    alt="Typing Animation – AmirHosein Mirzanejad"
-  />
-</p>
-
-<!-- Coding GIF Section -->
-<div align="center" style="margin-top: 30px;">
-  <img
-    src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif"
-    alt="AmirHosein Mirzanejad – Coding Animation"
-    width="700"
-    style="max-width: 100%; border-radius: 10px;"
-  />
-</div>
-
-
-<!-- Profile Views Badge -->
-<p align="center" style="margin-top: 80px;">
-  <img 
-    src="https://komarev.com/ghpvc/?username=AM-mirzanejad&label=Profile+Views&color=39FF14&style=for-the-badge" 
-    alt="GitHub Profile Views" 
-    height="85"
-  />
-</p>
-
-
-
-
-<!-- Contact Information -->
 <div align="center">
+  <img src="./brand/logo-circle.png" alt="Amirhosein Mirzanejad — AI Engineer" width="190" />
 
-  <h2 style="font-size: 32px; color: #39FF14; margin-bottom: 25px;">
-    📫 Contact Me
-  </h2>
+  <h1>Hi, I'm Amirhosein Mirzanejad 👋</h1>
 
   <p>
-    <a href="https://t.me/AMmirzanejad" target="_blank">
-      <img src="https://img.shields.io/badge/Telegram-0A0A0A?style=for-the-badge&logo=telegram&logoColor=39FF14&height=45" alt="Telegram"/>
-    </a>
-    <a href="mailto:AM.mirzanejad@gmail.com" target="_blank">
-      <img src="https://img.shields.io/badge/Email-0A0A0A?style=for-the-badge&logo=gmail&logoColor=39FF14&height=45" alt="Email"/>
-    </a>
-    <a href="https://www.linkedin.com/in/am-mirzanejad" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=39FF14&height=45" alt="LinkedIn"/>
-    </a>
-    <a href="https://github.com/AM-mirzanejad" target="_blank">
-      <img src="https://img.shields.io/badge/GitHub-0A0A0A?style=for-the-badge&logo=github&logoColor=39FF14&height=45" alt="GitHub"/>
-    </a>
+    <img
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=0EA5E9&center=true&vCenter=true&width=720&lines=AI+Engineer+%26+Machine+Learning+Developer;Deep+Learning+%E2%80%A2+Data+Science+%E2%80%A2+Full-Stack+TypeScript;Building+Practical+AI+%26+Open-Source+Academic+Tools"
+      alt="Amirhosein Mirzanejad — AI Engineer"
+    />
   </p>
 
-  <hr style="width: 75%; margin: 30px auto; border: 2px solid #39FF14; border-radius: 4px;">
+  <p>
+    <a href="https://www.linkedin.com/in/am-mirzanejad" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0F294A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
+    </a>
+    <a href="https://t.me/AMmirzanejad" target="_blank">
+      <img src="https://img.shields.io/badge/Telegram-0F294A?style=for-the-badge&logo=telegram&logoColor=38BDF8" alt="Telegram" />
+    </a>
+    <a href="mailto:AM.mirzanejad@gmail.com" target="_blank">
+      <img src="https://img.shields.io/badge/Email-0F294A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
+    </a>
+    <a href="https://am-mirzanejad.github.io/university-of-tehran-thesis-generator/" target="_blank">
+      <img src="https://img.shields.io/badge/Flagship_App-Tehran_Thesis-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Tehran Thesis Live" />
+    </a>
+    <img src="https://komarev.com/ghpvc/?username=AM-mirzanejad&label=Profile+Views&color=0F294A&style=for-the-badge" alt="Profile Views" />
+  </p>
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 **Software Engineering** graduate from **Shamsipour University** — based in **Tehran, Iran**.
+- 🤖 Focused on **Machine Learning**, **Deep Learning**, **Applied Data Science**, and **Full-Stack Web Engineering**.
+- 🚀 Creator of **[Tehran Thesis](https://github.com/AM-mirzanejad/university-of-tehran-thesis-generator)** — an open-source, browser-based LaTeX/XePersian & A4 Thesis Studio supporting all 29 colleges and faculties of the University of Tehran.
+- 🔬 Passionate about turning research ideas into clean, reliable, and user-friendly software products.
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Domain | Highlights | Stack |
+| :--- | :--- | :--- | :--- |
+| **[Tehran Thesis (`university-of-tehran-thesis-generator`)](https://github.com/AM-mirzanejad/university-of-tehran-thesis-generator)** | Full-Stack Web & LaTeX | Live A4 Studio, Word/PDF importer, KaTeX math, Chart.js, instant PDF/DOCX/ZIP export ([Live Demo](https://am-mirzanejad.github.io/university-of-tehran-thesis-generator/)) | `TypeScript` `React` `LaTeX` `Tailwind` |
+| **[Heart Failure Prediction](https://github.com/AM-mirzanejad/Heart-Failure-Prediction)** | Healthcare ML | Clinical classification pipeline for cardiovascular risk assessment (★4) | `Python` `Scikit-Learn` `NumPy` |
+| **[Stroke Prediction](https://github.com/AM-mirzanejad/Stroke-Prediction)** | Healthcare ML | Predictive modeling, EDA, and class-imbalance handling on clinical records | `Python` `Pandas` `Scikit-Learn` |
+| **[Car Price Prediction](https://github.com/AM-mirzanejad/Car-Price-Prediction)** | Regression ML | Feature engineering & ensemble regression for vehicle market valuation | `Python` `Scikit-Learn` `Seaborn` |
+| **[Hotel Reservation Prediction](https://github.com/AM-mirzanejad/Prediction-Hotel-Reservation)** | Business Analytics ML | Booking cancellation forecasting to reduce hospitality revenue loss | `Python` `Pandas` `ML` |
+| **[House Price Predictor](https://github.com/AM-mirzanejad/HousePricePredictor)** | Real Estate ML | End-to-end housing price estimation notebook & evaluation pipeline | `Python` `NumPy` `Matplotlib` |
+
+---
+
+## 🛠️ Tech Stack & Libraries
+
+<div align="center">
+
+**AI, Machine Learning & Deep Learning**
+
+![Python](https://img.shields.io/badge/Python-0F294A?style=for-the-badge&logo=python&logoColor=38BDF8)
+![PyTorch](https://img.shields.io/badge/PyTorch-0F294A?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-0F294A?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
+![Keras](https://img.shields.io/badge/Keras-0F294A?style=for-the-badge&logo=keras&logoColor=D00000)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-0F294A?style=for-the-badge&logo=scikit-learn&logoColor=F7931E)
+![OpenCV](https://img.shields.io/badge/OpenCV-0F294A?style=for-the-badge&logo=opencv&logoColor=5C3EE8)
+![NLTK](https://img.shields.io/badge/NLTK-0F294A?style=for-the-badge&logo=python&logoColor=38BDF8)
+
+**Data Science, Analytics & Scraping**
+
+![Pandas](https://img.shields.io/badge/Pandas-0F294A?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-0F294A?style=for-the-badge&logo=numpy&logoColor=4DABCF)
+![Plotly](https://img.shields.io/badge/Plotly-0F294A?style=for-the-badge&logo=plotly&logoColor=3F4F75)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-0F294A?style=for-the-badge&logo=python&logoColor=38BDF8)
+![Seaborn](https://img.shields.io/badge/Seaborn-0F294A?style=for-the-badge&logo=python&logoColor=38BDF8)
+![Statsmodels](https://img.shields.io/badge/Statsmodels-0F294A?style=for-the-badge&logo=python&logoColor=38BDF8)
+![UMAP](https://img.shields.io/badge/UMAP-0F294A?style=for-the-badge&logo=python&logoColor=38BDF8)
+![Scrapy](https://img.shields.io/badge/Scrapy-0F294A?style=for-the-badge&logo=python&logoColor=60A839)
+
+**Web Engineering & Tooling**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-0F294A?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![React](https://img.shields.io/badge/React-0F294A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F294A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
+![LaTeX](https://img.shields.io/badge/LaTeX-0F294A?style=for-the-badge&logo=latex&logoColor=008080)
+![Git](https://img.shields.io/badge/Git-0F294A?style=for-the-badge&logo=git&logoColor=F05032)
 
 </div>
 
+---
 
+## 📊 GitHub Activity
 
-
-
-
-<!-- Galactic Achievements -->
-<h3 align="center" style="color:#39FF14; margin-bottom: 20px;">🌌 Galactic Achievements</h3>
-
-<div align="center" style="
-    background: linear-gradient(135deg, #0A0A0A 0%, #111111 30%, #0F3 60%, #0A0A0A 100%);
-    padding: 30px; 
-    border-radius: 25px; 
-    display:inline-block; 
-    box-shadow: 0 0 25px #39FF14, inset 0 0 15px #39FF14;">
-  <img 
-    src="https://github-profile-trophy.vercel.app/?username=AM-mirzanejad&theme=dark&margin-w=15&margin-h=15&row=1&column=6&no-frame=true&no-bg=false&rank=top-language&rank=commit&rank=issue&rank=open-source&rank=reviewer&rank=pro" 
-    alt="GitHub Trophy" 
-    width="850"
-    style="border-radius: 15px;"
+<div align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=AM-mirzanejad&theme=tokyonight&hide_border=true&ring=0EA5E9&fire=38BDF8&currStreakLabel=38BDF8"
+    alt="GitHub Streak Stats"
   />
 </div>
 
+<br />
 
-
-
-
-<!-- Cool Animated Contribution Graph -->
-<h3 align="center" style="color:#39FF14; margin-bottom: 15px;">📈 Contribution Activity</h3>
-<div align="center" style="display:inline-block; padding:15px; background: #0A0A0A; border-radius: 20px; box-shadow: 0 0 20px #39FF14;">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" 
-       alt="GitHub Contribution Snake" 
-       width="850"
-       style="border-radius: 12px;"
-  />
+<div align="center">
+  <img src="./Robot%20Hand%20AI.gif" alt="AI Engineering" width="460" />
 </div>
 
-<!-- Cosmic Design Footer – Neon Galaxy Theme -->
-<h3 align="center" style="color:#39FF14; margin-top: 30px; margin-bottom: 15px;">🌌 Profile Summary</h3>
+---
 
-<div align="center" style="
-    display:inline-block;
-    padding:25px;
-    background: linear-gradient(135deg, #0A0A0A 0%, #111111 40%, #39FF14 70%, #0A0A0A 100%);
-    border-radius:25px;
-    box-shadow: 0 0 25px #39FF14, inset 0 0 15px #39FF14;
-">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AM-mirzanejad&theme=dark" 
-       alt="Profile Details" 
-       width="850"
-       style="border-radius:15px;"
-  />
+<div align="center">
+  <img src="./brand/logo-horizontal.png" alt="Amirhosein Mirzanejad — AI Engineer" height="100" />
 </div>
-
-
-
-<!-- Header Typing Animation -->
-<p align="center" style="margin-bottom: 25px;">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=39FF14&center=true&vCenter=true&width=750&lines=AI+Engineer+%7C+Innovator+%7C+Data+Scientist" 
-       alt="Typing Animation – AmirHosein Mirzanejad"/>
-</p>
-
-<!-- Profile Views Badge -->
-<p align="center" style="margin-top: 15px; margin-bottom: 40px;">
-  <img src="https://komarev.com/ghpvc/?username=AM-mirzanejad&label=Profile+Views&color=39FF14&style=for-the-badge" 
-       alt="GitHub Profile Views" 
-       height="45"/>
-</p>
-
-<!-- Introduction Section -->
-<div align="center" style="
-    background: linear-gradient(135deg, #0A0A0A 0%, #111111 40%, #39FF14 70%, #0A0A0A 100%);
-    padding: 25px; 
-    border-radius: 25px; 
-    box-shadow: 0 0 25px #39FF14, inset 0 0 15px #39FF14;
-    max-width: 900px;
-    margin: auto;
-">
-  <h3 align="center" style="color:white; margin-bottom:15px;">🌟 AI Engineer & Innovator from Iran</h3>
-</div>
-
-<hr style="margin-top: 40px; margin-bottom: 40px; border-color:#39FF14;">
-
-
-<!-- Who I Am & Skills – Dark Theme -->
-<p align="center" style="color:#CFCFCF; font-size:18px; line-height:1.6; max-width:800px; margin:auto;">
-Hi! I'm <strong style="color:#39FF14;">AmirHosein Mirzanejad</strong>, a Data Scientist & AI Engineer from Iran.  
-I specialize in <span style="color:#39FF14;">Python, Machine Learning 🤖, Deep Learning</span>, and building innovative projects 🌌.
-</p>
-
-<p align="center" style="margin-top:20px;">
-  <img src="https://img.shields.io/badge/Python-39FF14?style=for-the-badge&logo=python&logoColor=white&color=0A0A0A" alt="Python"/>
-  <img src="https://img.shields.io/badge/Machine_Learning-39FF14?style=for-the-badge&logo=TensorFlow&logoColor=white&color=0A0A0A" alt="ML"/>
-  <img src="https://img.shields.io/badge/Deep_Learning-39FF14?style=for-the-badge&logo=PyTorch&logoColor=white&color=0A0A0A" alt="DL"/>
-  <img src="https://img.shields.io/badge/Data_Science-39FF14?style=for-the-badge&logo=databricks&logoColor=white&color=0A0A0A" alt="DS"/>
-  <img src="https://img.shields.io/badge/AI-39FF14?style=for-the-badge&logo=opencv&logoColor=white&color=0A0A0A" alt="AI"/>
-</p>
-
-
-<!-- Libraries Section – Neon Green with Logos -->
-<h3 align="center" style="color:#39FF14; margin-top:40px; margin-bottom:20px;">📚 Libraries & Tools</h3>
-
-<div align="center" style="display:flex; flex-wrap:wrap; gap:15px; justify-content:center;">
-  <a href="https://pandas.pydata.org/" target="_blank">
-    <img src="https://img.shields.io/badge/Pandas-0A0A0A?style=for-the-badge&logo=pandas&logoColor=39FF14&height=45" alt="Pandas"/>
-  </a>
-  <a href="https://numpy.org/" target="_blank">
-    <img src="https://img.shields.io/badge/NumPy-0A0A0A?style=for-the-badge&logo=numpy&logoColor=39FF14&height=45" alt="NumPy"/>
-  </a>
-  <a href="https://matplotlib.org/" target="_blank">
-    <img src="https://img.shields.io/badge/Matplotlib-0A0A0A?style=for-the-badge&logo=python&logoColor=39FF14&height=45" alt="Matplotlib"/>
-  </a>
-  <a href="https://seaborn.pydata.org/" target="_blank">
-    <img src="https://img.shields.io/badge/Seaborn-0A0A0A?style=for-the-badge&logo=python&logoColor=39FF14&height=45" alt="Seaborn"/>
-  </a>
-  <a href="https://scikit-learn.org/" target="_blank">
-    <img src="https://img.shields.io/badge/Scikit--Learn-0A0A0A?style=for-the-badge&logo=scikit-learn&logoColor=39FF14&height=45" alt="Scikit-learn"/>
-  </a>
-  <a href="https://keras.io/" target="_blank">
-    <img src="https://img.shields.io/badge/Keras-0A0A0A?style=for-the-badge&logo=keras&logoColor=39FF14&height=45" alt="Keras"/>
-  </a>
-  <a href="https://www.tensorflow.org/" target="_blank">
-    <img src="https://img.shields.io/badge/TensorFlow-0A0A0A?style=for-the-badge&logo=tensorflow&logoColor=39FF14&height=45" alt="TensorFlow"/>
-  </a>
-  <a href="https://pytorch.org/" target="_blank">
-    <img src="https://img.shields.io/badge/PyTorch-0A0A0A?style=for-the-badge&logo=pytorch&logoColor=39FF14&height=45" alt="PyTorch"/>
-  </a>
-  <a href="https://www.nltk.org/" target="_blank">
-    <img src="https://img.shields.io/badge/NLTK-0A0A0A?style=for-the-badge&logo=python&logoColor=39FF14&height=45" alt="NLTK"/>
-  </a>
-  <a href="https://opencv.org/" target="_blank">
-    <img src="https://img.shields.io/badge/OpenCV-0A0A0A?style=for-the-badge&logo=opencv&logoColor=39FF14&height=45" alt="OpenCV"/>
-  </a>
-  <a href="https://umap-learn.readthedocs.io/en/latest/" target="_blank">
-    <img src="https://img.shields.io/badge/UMAP-0A0A0A?style=for-the-badge&logo=python&logoColor=39FF14&height=45" alt="UMAP"/>
-  </a>
-  <a href="https://plotly.com/python/" target="_blank">
-    <img src="https://img.shields.io/badge/Plotly-0A0A0A?style=for-the-badge&logo=python&logoColor=39FF14&height=45" alt="Plotly"/>
-  </a>
-  <a href="https://www.statsmodels.org/stable/index.html" target="_blank">
-    <img src="https://img.shields.io/badge/Statsmodels-0A0A0A?style=for-the-badge&logo=python&logoColor=39FF14&height=45" alt="Statsmodels"/>
-  </a>
-  <a href="https://beautiful-soup-4.readthedocs.io/en/latest/" target="_blank">
-    <img src="https://img.shields.io/badge/Beautiful_Soup-0A0A0A?style=for-the-badge&logo=python&logoColor=39FF14&height=45" alt="Beautiful Soup"/>
-  </a>
-  <a href="https://scrapy.org/" target="_blank">
-    <img src="https://img.shields.io/badge/Scrapy-0A0A0A?style=for-the-badge&logo=python&logoColor=39FF14&height=45" alt="Scrapy"/>
-  </a>
-</div>
-
-
-
-
-
-
-
-![Coding GIF](https://github.com/AM-mirzanejad/AM-mirzanejad/blob/main/Robot%20Hand%20AI.gif)
-

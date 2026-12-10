@@ -1,0 +1,40 @@
+name: Update Dynamic AI Dashboard
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate_dashboard.py"
+      - ".github/workflows/dynamic-profile.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-dashboard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate animated AI Dashboard SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_dashboard.py
+
+      - name: Commit updated dashboard if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/ai-dashboard.svg
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(dashboard): auto-update live GitHub AI dashboard SVG"
+            git push
+          fi

@@ -1,12 +1,20 @@
-<div align="center">
-  <img src="./brand/logo-circle.png" alt="Amirhosein Mirzanejad — AI Engineer" width="190" />
+<!-- Animated Waving Header -->
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:081428,50:0F294A,100:0EA5E9&height=180&section=header&text=Amirhosein%20Mirzanejad&fontSize=38&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Full-Stack%20TypeScript&descSize=16&descAlignY=62"
+    alt="Amirhosein Mirzanejad Animated Header"
+    width="100%"
+  />
+</p>
 
-  <h1>Hi, I'm Amirhosein Mirzanejad 👋</h1>
+<!-- Brand Identity & Live Typing -->
+<div align="center">
+  <img src="./brand/logo-circle.png" alt="Amirhosein Mirzanejad — AI Engineer" width="185" />
 
   <p>
     <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=0EA5E9&center=true&vCenter=true&width=720&lines=AI+Engineer+%26+Machine+Learning+Developer;Deep+Learning+%E2%80%A2+Data+Science+%E2%80%A2+Full-Stack+TypeScript;Building+Practical+AI+%26+Open-Source+Academic+Tools"
-      alt="Amirhosein Mirzanejad — AI Engineer"
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=0EA5E9&center=true&vCenter=true&width=760&lines=Hi+%F0%9F%91%8B%2C+I'm+Amirhosein+Mirzanejad;AI+Engineer+%7C+Machine+Learning+%26+Deep+Learning;Creator+of+Tehran+Thesis+(29+UT+Faculties+Supported);Turning+Research+Ideas+into+Production+Software"
+      alt="Typing Animation — Amirhosein Mirzanejad"
     />
   </p>
 
@@ -21,7 +29,7 @@
       <img src="https://img.shields.io/badge/Email-0F294A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
     </a>
     <a href="https://am-mirzanejad.github.io/university-of-tehran-thesis-generator/" target="_blank">
-      <img src="https://img.shields.io/badge/Flagship_App-Tehran_Thesis-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Tehran Thesis Live" />
+      <img src="https://img.shields.io/badge/Live_App-Tehran_Thesis-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Tehran Thesis Live" />
     </a>
     <img src="https://komarev.com/ghpvc/?username=AM-mirzanejad&label=Profile+Views&color=0F294A&style=for-the-badge" alt="Profile Views" />
   </p>
@@ -29,12 +37,56 @@
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 About Me & Workspace
 
-- 🎓 **Software Engineering** graduate from **Shamsipour University** — based in **Tehran, Iran**.
-- 🤖 Focused on **Machine Learning**, **Deep Learning**, **Applied Data Science**, and **Full-Stack Web Engineering**.
-- 🚀 Creator of **[Tehran Thesis](https://github.com/AM-mirzanejad/university-of-tehran-thesis-generator)** — an open-source, browser-based LaTeX/XePersian & A4 Thesis Studio supporting all 29 colleges and faculties of the University of Tehran.
-- 🔬 Passionate about turning research ideas into clean, reliable, and user-friendly software products.
+<table>
+  <tr>
+    <td width="55%" valign="middle">
+      <ul>
+        <li>🎓 <strong>Software Engineering</strong> graduate from <strong>Shamsipour University</strong> — based in <strong>Tehran, Iran</strong>.</li>
+        <li>🤖 Specialized in <strong>Machine Learning</strong>, <strong>Deep Learning</strong>, <strong>Applied Data Science</strong>, and <strong>Full-Stack Web Engineering</strong>.</li>
+        <li>🚀 Creator of <a href="https://github.com/AM-mirzanejad/university-of-tehran-thesis-generator"><strong>Tehran Thesis</strong></a> — an automated LaTeX/XePersian &amp; Live A4 Thesis Studio supporting all 29 University of Tehran faculties.</li>
+        <li>⚡ Passionate about building interactive, intelligent, and open-source tools that solve real-world problems.</li>
+      </ul>
+    </td>
+    <td width="45%" align="center" valign="middle">
+      <img
+        src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif"
+        alt="Amirhosein Mirzanejad — Coding Workspace"
+        width="100%"
+      />
+    </td>
+  </tr>
+</table>
+
+---
+
+## ⚡ Live Engineering Telemetry (Auto-Updated via GitHub Actions)
+
+<div align="center">
+  <img src="./assets/ai-dashboard.svg" alt="Live GitHub Engineering Telemetry Dashboard" width="840" />
+</div>
+
+<br />
+
+<div align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=AM-mirzanejad&theme=tokyonight&hide_border=true&ring=0EA5E9&fire=38BDF8&currStreakLabel=38BDF8"
+    alt="GitHub Streak Stats"
+  />
+</div>
+
+---
+
+## 🐍 Live Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AM-mirzanejad/AM-mirzanejad/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AM-mirzanejad/AM-mirzanejad/output/github-snake.svg" />
+    <img alt="Amirhosein Mirzanejad Contribution Snake" src="https://raw.githubusercontent.com/AM-mirzanejad/AM-mirzanejad/output/github-snake.svg" width="840" />
+  </picture>
+</div>
 
 ---
 
@@ -88,23 +140,19 @@
 
 ---
 
-## 📊 GitHub Activity
+## 🤖 AI Engineering Showcase
 
 <div align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=AM-mirzanejad&theme=tokyonight&hide_border=true&ring=0EA5E9&fire=38BDF8&currStreakLabel=38BDF8"
-    alt="GitHub Streak Stats"
-  />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="./Robot%20Hand%20AI.gif" alt="AI Engineering" width="460" />
-</div>
-
----
-
-<div align="center">
+  <img src="./Robot%20Hand%20AI.gif" alt="AI Engineering" width="480" />
+  <br /><br />
   <img src="./brand/logo-horizontal.png" alt="Amirhosein Mirzanejad — AI Engineer" height="100" />
 </div>
+
+<!-- Animated Waving Footer -->
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:0F294A,100:081428&height=110&section=footer&animation=fadeIn"
+    alt="Footer Wave"
+    width="100%"
+  />
+</p>

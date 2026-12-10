@@ -2,14 +2,13 @@ name: Update Dynamic AI Dashboard
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "0 */2 * * *"
   workflow_dispatch:
   push:
     branches:
       - main
-    paths:
-      - "scripts/generate_dashboard.py"
-      - ".github/workflows/dynamic-profile.yml"
+    paths-ignore:
+      - "assets/**"
 
 permissions:
   contents: write

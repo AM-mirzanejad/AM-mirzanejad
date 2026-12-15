@@ -34,26 +34,26 @@
 
   <circle cx="48" cy="36" r="5" fill="#22C55E" class="pulse"/>
   <text x="64" y="41" fill="#F8FAFC" font-size="16" font-weight="700">Live GitHub Engineering Telemetry</text>
-  <text x="800" y="41" fill="#94A3B8" font-size="11.5" text-anchor="end">Auto-updated: 2026-12-14 15:10 IRST</text>
+  <text x="800" y="41" fill="#94A3B8" font-size="11.5" text-anchor="end">Auto-updated: 2026-12-15 12:41 IRST</text>
 
   <g>
     <rect x="40" y="68" width="175" height="92" rx="12" fill="#0F294A" stroke="#1E40AF" stroke-width="1"/>
     <text x="56" y="94" fill="#94A3B8" font-size="11.5" font-weight="600">PUBLIC REPOSITORIES</text>
-    <text x="56" y="132" fill="#38BDF8" font-size="30" font-weight="800">11</text>
+    <text x="56" y="132" fill="#38BDF8" font-size="30" font-weight="800">12</text>
     <text x="56" y="149" fill="#CBD5E1" font-size="11">Open-source &amp; ML</text>
   </g>
 
   <g>
     <rect x="235" y="68" width="175" height="92" rx="12" fill="#0F294A" stroke="#1E40AF" stroke-width="1"/>
     <text x="251" y="94" fill="#94A3B8" font-size="11.5" font-weight="600">TOTAL STARS</text>
-    <text x="251" y="132" fill="#FBBF24" font-size="30" font-weight="800">11</text>
+    <text x="251" y="132" fill="#FBBF24" font-size="30" font-weight="800">12</text>
     <text x="251" y="149" fill="#CBD5E1" font-size="11">Across ML &amp; Web</text>
   </g>
 
   <g>
     <rect x="430" y="68" width="175" height="92" rx="12" fill="#0F294A" stroke="#1E40AF" stroke-width="1"/>
     <text x="446" y="94" fill="#94A3B8" font-size="11.5" font-weight="600">FOLLOWERS</text>
-    <text x="446" y="132" fill="#34D399" font-size="30" font-weight="800">13</text>
+    <text x="446" y="132" fill="#34D399" font-size="30" font-weight="800">15</text>
     <text x="446" y="149" fill="#CBD5E1" font-size="11">GitHub Community</text>
   </g>
 
@@ -67,8 +67,8 @@
   <text x="40" y="196" fill="#E2E8F0" font-size="13" font-weight="700">Most Used Languages (Live Codebase Breakdown)</text>
   <rect x="40" y="212" width="760" height="14" rx="7" fill="#1E293B"/>
   <g clip-path="url(#barClip)">
-    <rect x="40.0" y="212" width="465.3" height="14" fill="#F59E0B" class="bar-seg" style="animation-delay:0.00s"/><rect x="505.3" y="212" width="167.4" height="14" fill="#3B82F6" class="bar-seg" style="animation-delay:0.12s"/><rect x="672.6" y="212" width="62.1" height="14" fill="#10B981" class="bar-seg" style="animation-delay:0.24s"/><rect x="734.7" y="212" width="33.9" height="14" fill="#38BDF8" class="bar-seg" style="animation-delay:0.36s"/><rect x="768.6" y="212" width="31.4" height="14" fill="#FACC15" class="bar-seg" style="animation-delay:0.48s"/>
+    <rect x="40.0" y="212" width="469.2" height="14" fill="#F59E0B" class="bar-seg" style="animation-delay:0.00s"/><rect x="509.2" y="212" width="115.1" height="14" fill="#FB7185" class="bar-seg" style="animation-delay:0.12s"/><rect x="624.3" y="212" width="98.2" height="14" fill="#3B82F6" class="bar-seg" style="animation-delay:0.24s"/><rect x="722.6" y="212" width="38.7" height="14" fill="#10B981" class="bar-seg" style="animation-delay:0.36s"/><rect x="761.3" y="212" width="38.7" height="14" fill="#38BDF8" class="bar-seg" style="animation-delay:0.48s"/>
   </g>
 
-  <g transform="translate(40,252)"><circle cx="6" cy="6" r="5" fill="#F59E0B"/><text x="18" y="10" fill="#E2E8F0" font-size="12" font-weight="600">Jupyter Notebook</text><text x="165" y="10" fill="#94A3B8" font-size="12" text-anchor="end">61.2%</text></g><g transform="translate(295,252)"><circle cx="6" cy="6" r="5" fill="#3B82F6"/><text x="18" y="10" fill="#E2E8F0" font-size="12" font-weight="600">TypeScript</text><text x="165" y="10" fill="#94A3B8" font-size="12" text-anchor="end">22.0%</text></g><g transform="translate(550,252)"><circle cx="6" cy="6" r="5" fill="#10B981"/><text x="18" y="10" fill="#E2E8F0" font-size="12" font-weight="600">TeX</text><text x="165" y="10" fill="#94A3B8" font-size="12" text-anchor="end">8.2%</text></g><g transform="translate(40,276)"><circle cx="6" cy="6" r="5" fill="#38BDF8"/><text x="18" y="10" fill="#E2E8F0" font-size="12" font-weight="600">Python</text><text x="165" y="10" fill="#94A3B8" font-size="12" text-anchor="end">4.5%</text></g><g transform="translate(295,276)"><circle cx="6" cy="6" r="5" fill="#FACC15"/><text x="18" y="10" fill="#E2E8F0" font-size="12" font-weight="600">JavaScript</text><text x="165" y="10" fill="#94A3B8" font-size="12" text-anchor="end">3.7%</text></g>
+  <g transform="translate(40,252)"><circle cx="6" cy="6" r="5" fill="#F59E0B"/><text x="18" y="10" fill="#E2E8F0" font-size="12" font-weight="600">Jupyter Notebook</text><text x="165" y="10" fill="#94A3B8" font-size="12" text-anchor="end">61.7%</text></g><g transform="translate(295,252)"><circle cx="6" cy="6" r="5" fill="#FB7185"/><text x="18" y="10" fill="#E2E8F0" font-size="12" font-weight="600">HTML</text><text x="165" y="10" fill="#94A3B8" font-size="12" text-anchor="end">15.1%</text></g><g transform="translate(550,252)"><circle cx="6" cy="6" r="5" fill="#3B82F6"/><text x="18" y="10" fill="#E2E8F0" font-size="12" font-weight="600">TypeScript</text><text x="165" y="10" fill="#94A3B8" font-size="12" text-anchor="end">12.9%</text></g><g transform="translate(40,276)"><circle cx="6" cy="6" r="5" fill="#10B981"/><text x="18" y="10" fill="#E2E8F0" font-size="12" font-weight="600">TeX</text><text x="165" y="10" fill="#94A3B8" font-size="12" text-anchor="end">5.1%</text></g><g transform="translate(295,276)"><circle cx="6" cy="6" r="5" fill="#38BDF8"/><text x="18" y="10" fill="#E2E8F0" font-size="12" font-weight="600">Python</text><text x="165" y="10" fill="#94A3B8" font-size="12" text-anchor="end">2.6%</text></g>
 </svg>
